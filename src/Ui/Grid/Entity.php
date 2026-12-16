@@ -14,7 +14,7 @@ declare(strict_types=1);
 namespace Spipu\ConfigurationBundle\Ui\Grid;
 
 use Spipu\ConfigurationBundle\Entity\Definition;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 class Entity extends Definition implements EntityInterface
 {

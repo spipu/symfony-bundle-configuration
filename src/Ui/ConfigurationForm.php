@@ -18,7 +18,7 @@ use Spipu\ConfigurationBundle\Exception\ConfigurationException;
 use Spipu\ConfigurationBundle\Service\ConfigurationManager;
 use Spipu\ConfigurationBundle\Service\ScopeService;
 use Spipu\ConfigurationBundle\Service\Storage;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Entity\Form\Field;
 use Spipu\UiBundle\Entity\Form\FieldConstraint;
 use Spipu\UiBundle\Entity\Form\FieldSet;
