@@ -25,7 +25,6 @@ class FieldSelectTest extends AbstractFieldTestCase
     {
         $container = $this->createMock(ContainerInterface::class);
         $container
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap(
                 [
